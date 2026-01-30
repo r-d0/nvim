@@ -1,4 +1,5 @@
 require("ruadhan.remap")
 require("ruadhan.lazy")
 require("ruadhan.settings")
+require ("ruadhan.lsp")
 print("Hello from ruadhan")
